@@ -1,0 +1,72 @@
+{
+ "root": "vue/strands",
+ "savedAt": "2026-12-07",
+ "pages": {
+  "/vue/strands/webmcp": [
+   "/vue/strands/frontend-tools"
+  ],
+  "/vue/strands/multi-agent/subagents": [
+   "/vue/strands/shared-state",
+   "/vue/strands/shared-state/streaming"
+  ],
+  "/vue/strands/telemetry": [],
+  "/vue/strands/build-with-agents": [],
+  "/vue/strands": [
+   "/vue/strands/backend/copilot-runtime",
+   "/vue/strands/inspector"
+  ],
+  "/vue/strands/frontend-tools": [],
+  "/vue/strands/community-frameworks": [],
+  "/vue/strands/prebuilt-components": [],
+  "/vue/strands/headless-threads": [
+   "/vue/strands/intelligence/quickstart",
+   "/vue/strands/intelligence/self-hosting",
+   "/vue/strands/intelligence/threads-explained",
+   "/vue/strands/threads-import"
+  ],
+  "/vue/strands/custom-look-and-feel/headless-ui": [],
+  "/vue/strands/custom-look-and-feel/slots": [],
+  "/vue/strands/prebuilt-components/copilot-threads-drawer": [],
+  "/vue/strands/generative-ui/tool-based": [],
+  "/vue/strands/generative-ui/tool-rendering": [],
+  "/vue/strands/generative-ui/mcp-apps": [],
+  "/vue/strands/shared-state": [],
+  "/vue/strands/shared-state/agent-readonly": [],
+  "/vue/strands/shared-state/rendering-in-app": [],
+  "/vue/strands/human-in-the-loop/governed-actions": [],
+  "/vue/strands/human-in-the-loop/headless": [
+   "/vue/strands/human-in-the-loop/useInterrupt"
+  ],
+  "/vue/strands/human-in-the-loop": [],
+  "/vue/strands/human-in-the-loop/useInterrupt": [
+   "/vue/strands/human-in-the-loop"
+  ],
+  "/vue/strands/threads-import": [
+   "/vue/strands/headless-threads",
+   "/vue/strands/intelligence/quickstart",
+   "/vue/strands/intelligence/threads-explained",
+   "/vue/strands/prebuilt-components/copilot-threads-drawer",
+   "/vue/strands/quickstart"
+  ],
+  "/vue/strands/inspector": [
+   "/vue/strands/AG-UI-Streams",
+   "/vue/strands/agent-config",
+   "/vue/strands/agentic-protocols/ag-ui",
+   "/vue/strands/backend/copilot-runtime",
+   "/vue/strands/backend/runtime-endpoints",
+   "/vue/strands/frontend-tools",
+   "/vue/strands/headless-threads",
+   "/vue/strands/intelligence/overview",
+   "/vue/strands/intelligence/quickstart",
+   "/vue/strands/learning",
+   "/vue/strands/quickstart",
+   "/vue/strands/shared-state",
+   "/vue/strands/shared-state/agent-readonly",
+   "/vue/strands/troubleshooting/debug-mode",
+   "/vue/strands/vs-code-extension"
+  ],
+  "/vue/strands/vs-code-extension": [
+   "/vue/strands/troubleshooting/event-inspector"
+  ]
+ }
+}
